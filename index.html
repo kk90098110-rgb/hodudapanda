@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>호두다판다 Hodu dapanda | 공식 스토어 · Official Store</title>
+<meta name="description" content="고양이 호두와 카피바라의 작은 상점. Bold &amp; Easy 컬러링북과 어린이 그림책(Amazon), LINE 이모티콘, 유튜브·클립·틱톡 채널을 한곳에서 만나보세요. Books, LINE stickers and official channels by Hodu dapanda.">
+<meta name="theme-color" content="#FFF8EF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hodu dapanda">
+<meta property="og:title" content="호두다판다 Hodu dapanda | 공식 스토어">
+<meta property="og:description" content="Bold &amp; Easy 컬러링북 · 어린이 그림책 · LINE 이모티콘 · 공식 영상 채널을 한곳에서.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+  :root{
+    --cream:#FFF8EF;
+    --card:#FFFFFF;
+    --ink:#3E2E24;
+    --ink-soft:#6B5445;
+    --muted:#95806F;
+    --accent:#E2853C;
+    --accent-dark:#C96B28;
+    --accent-soft:#FCE7CF;
+    --green:#7E9B5C;
+    --line:#F2E3D3;
+    --shadow:0 10px 30px -18px rgba(96,64,34,.45);
+    --radius:22px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",system-ui,-apple-system,sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:100%;max-width:900px;margin:0 auto;padding:0 20px}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;
+    padding:30px 0 8px;
+    background:
+      radial-gradient(115% 80% at 8% -12%, #FFE4C2 0%, rgba(255,228,194,0) 62%),
+      radial-gradient(90% 70% at 100% 0%, #E9F0D9 0%, rgba(233,240,217,0) 58%);
+  }
+  .hero__grid{display:grid;grid-template-columns:1fr;gap:22px;align-items:center}
+  .brandline{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+  .brandline img{width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 6px 14px -8px rgba(96,64,34,.5)}
+  .brandline span{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-dark);font-weight:700}
+  h1{font-size:clamp(30px,8.4vw,46px);line-height:1.12;margin:0 0 6px;letter-spacing:-.02em}
+  h1 .en{display:block;font-size:clamp(15px,4.4vw,20px);font-weight:600;color:var(--muted);letter-spacing:.06em;margin-top:8px}
+  .tagline{margin:14px 0 0;font-size:clamp(14px,3.9vw,16px);color:var(--ink-soft)}
+  .tagline .en{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+  .jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  .jump a{
+    display:inline-flex;align-items:center;gap:6px;
+    padding:9px 14px;border-radius:999px;background:#fff;
+    font-size:13.5px;font-weight:600;color:var(--ink-soft);
+    border:1px solid var(--line);box-shadow:0 6px 16px -14px rgba(96,64,34,.6);
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .jump a:hover{transform:translateY(-2px);box-shadow:0 10px 20px -14px rgba(96,64,34,.7)}
+  .hero__art{position:relative;justify-self:center;width:min(72%,290px)}
+  .hero__art::before{
+    content:"";position:absolute;inset:-14% -12% -8%;border-radius:50%;
+    background:radial-gradient(circle at 50% 45%,#FFE0BB 0%,rgba(255,224,187,0) 70%);
+    z-index:0;
+  }
+  .hero__art img{position:relative;z-index:1;width:100%;border-radius:18px;box-shadow:0 26px 46px -24px rgba(96,64,34,.65)}
+
+  /* ---------- sections ---------- */
+  section{padding:40px 0 6px}
+  .sec-head{display:flex;align-items:baseline;gap:10px;margin-bottom:4px;flex-wrap:wrap}
+  .sec-head h2{font-size:clamp(19px,5vw,23px);margin:0;letter-spacing:-.01em}
+  .sec-head .en{font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.04em}
+  .sec-sub{margin:2px 0 18px;font-size:13.5px;color:var(--muted)}
+  .sec-sub .en{display:block;font-size:12.5px;margin-top:2px}
+
+  /* ---------- books ---------- */
+  .books{display:grid;grid-template-columns:1fr;gap:14px}
+  .book{
+    display:flex;gap:14px;align-items:flex-start;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:14px;box-shadow:var(--shadow);
+  }
+  .book__cover{flex:0 0 104px;border-radius:12px;overflow:hidden;background:#FBF1E4;box-shadow:0 8px 18px -12px rgba(96,64,34,.7)}
+  .book__cover img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+  .book__info{flex:1 1 auto;min-width:0}
+  .chip{
+    display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;
+    padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-dark);
+  }
+  .chip--green{background:#EDF2E2;color:#5F7A43}
+  .book h3{margin:8px 0 2px;font-size:16.5px;line-height:1.3;letter-spacing:-.01em}
+  .book .series{margin:0;font-size:12.5px;color:var(--muted)}
+  .book__links{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px}
+  .btn{
+    display:inline-flex;align-items:center;gap:7px;
+    padding:9px 13px;border-radius:12px;font-size:13px;font-weight:700;
+    background:var(--accent);color:#fff;
+    box-shadow:0 8px 18px -12px rgba(201,107,40,.9);
+    transition:transform .18s ease,background .18s ease;
+  }
+  .btn:hover{transform:translateY(-1px);background:var(--accent-dark)}
+  .btn .price{font-weight:600;opacity:.92}
+  .btn--soft{background:#FFF1E0;color:var(--accent-dark);box-shadow:none;border:1px solid #F3D8BC}
+  .btn--soft:hover{background:#FCE6CD}
+
+  /* ---------- stickers ---------- */
+  .stickers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .sticker{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:12px 12px 14px;box-shadow:var(--shadow);
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .sticker:hover{transform:translateY(-3px);box-shadow:0 16px 30px -20px rgba(96,64,34,.65)}
+  .sticker img{width:100%;height:auto;aspect-ratio:37/32;object-fit:contain;border-radius:12px;background:#FFF6EC}
+  .sticker h3{margin:10px 0 1px;font-size:14px;line-height:1.32;letter-spacing:-.01em}
+  .sticker p{margin:0;font-size:11.5px;color:var(--muted);line-height:1.35}
+  .sticker .badge{
+    display:inline-block;margin-top:8px;font-size:10.5px;font-weight:700;letter-spacing:.06em;
+    padding:3px 8px;border-radius:999px;background:#EDF2E2;color:#5F7A43;
+  }
+  .sticker .badge--jp{background:#F1EDF8;color:#6E5C90}
+  .author-link{
+    display:flex;align-items:center;gap:12px;justify-content:space-between;
+    margin-top:14px;padding:14px 16px;border-radius:18px;
+    background:#fff;border:1px dashed #E3C9AC;color:var(--accent-dark);font-weight:700;font-size:13.5px;
+  }
+  .author-link span.small{display:block;font-size:11.5px;font-weight:600;color:var(--muted);margin-top:2px}
+  .author-link .arrow{font-size:18px;color:var(--accent);flex:0 0 auto}
+
+  /* ---------- channels ---------- */
+  .channels{display:grid;gap:11px}
+  .channel{
+    display:flex;align-items:center;gap:13px;
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:14px 16px;box-shadow:var(--shadow);
+    transition:transform .18s ease;
+  }
+  .channel:hover{transform:translateY(-2px)}
+  .channel .ico{
+    flex:0 0 42px;width:42px;height:42px;border-radius:13px;
+    display:grid;place-items:center;font-size:19px;
+  }
+  .ico--yt{background:#FFE9E6}
+  .ico--clip{background:#E7F4EA}
+  .ico--tt{background:#EEEAF6}
+  .channel h3{margin:0;font-size:14.5px}
+  .channel p{margin:1px 0 0;font-size:12px;color:var(--muted)}
+  .channel .go{margin-left:auto;color:var(--accent);font-size:17px}
+
+  /* ---------- footer ---------- */
+  footer{padding:42px 0 46px;text-align:center}
+  .foot-line{
+    height:1px;background:linear-gradient(90deg,transparent,#EBD6C0,transparent);
+    margin:0 auto 22px;max-width:420px;
+  }
+  footer .mark{width:46px;height:46px;border-radius:50%;background:#fff;margin:0 auto 12px;box-shadow:0 8px 20px -14px rgba(96,64,34,.8)}
+  footer .name{font-weight:700;letter-spacing:.02em}
+  footer .small{margin:6px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7}
+
+  @media (min-width:640px){
+    .books{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .book{flex-direction:column;padding:14px 14px 16px;height:100%}
+    .book__cover{flex:0 0 auto;width:100%}
+    .sticker h3{font-size:15px}
+    .channels{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .channel{flex-direction:column;align-items:flex-start;gap:10px;padding:16px}
+    .channel .go{margin:0;align-self:flex-end}
+  }
+  @media (min-width:780px){
+    .hero{padding:46px 0 10px}
+    .hero__grid{grid-template-columns:1.15fr .85fr;gap:28px}
+    .hero__art{width:100%;justify-self:end}
+    .hero__art img{border-radius:20px}
+    section{padding:52px 0 6px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div>
+        <div class="brandline">
+          <img src="assets/hodu-mark.webp" alt="호두냥 캐릭터" width="44" height="44">
+          <span>Hodu dapanda · Official</span>
+        </div>
+        <h1>호두다판다<span class="en">Hodu dapanda</span></h1>
+        <p class="tagline">
+          고양이 호두와 카피바라가 사는 작은 상점
+          <span class="en">A cozy little shop of books, stickers &amp; sounds</span>
+        </p>
+        <nav class="jump" aria-label="바로가기">
+          <a href="#books">📚 책 · Books</a>
+          <a href="#stickers">💬 스티커 · Stickers</a>
+          <a href="#channels">▶ 채널 · Channels</a>
+        </nav>
+      </div>
+      <div class="hero__art">
+        <img src="assets/hero-cozy.webp" alt="Cozy Capybara 컬러링북 표지" width="900" height="1200" fetchpriority="high">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="books">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>📚 아마존 책</h2>
+        <span class="en">Amazon Books</span>
+      </div>
+      <p class="sec-sub">
+        Bold &amp; Easy 컬러링북과 어린이 그림책 — 아마존에서 바로 구매할 수 있어요.
+        <span class="en">Coloring books &amp; a picture book, available on Amazon.</span>
+      </p>
+
+      <div class="books">
+        <article class="book">
+          <a class="book__cover" href="https://www.amazon.com/dp/B0HTC9GG3Y" target="_blank" rel="noopener" aria-label="Cozy Capybara 페이퍼백, 아마존에서 보기">
+            <img src="assets/cover-cozy.webp" alt="Cozy Capybara Bold &amp; Easy Coloring Book 표지" width="620" height="826" loading="lazy">
+          </a>
+          <div class="book__info">
+            <span class="chip">Coloring Book</span>
+            <h3>Cozy Capybara</h3>
+            <p class="series">Bold &amp; Easy Coloring Book · 30 pages</p>
+            <div class="book__links">
+              <a class="btn" href="https://www.amazon.com/dp/B0HTC9GG3Y" target="_blank" rel="noopener">Paperback <span class="price">$9.99</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="book">
+          <a class="book__cover" href="https://www.amazon.com/dp/B0HT82JYN4" target="_blank" rel="noopener" aria-label="Joseon Hanbok Capybara 페이퍼백, 아마존에서 보기">
+            <img src="assets/cover-joseon.webp" alt="Joseon Hanbok Capybara Bold &amp; Easy Coloring Book 표지" width="620" height="826" loading="lazy">
+          </a>
+          <div class="book__info">
+            <span class="chip">Coloring Book</span>
+            <h3>Joseon Hanbok Capybara</h3>
+            <p class="series">Bold &amp; Easy Coloring Book · 30 pages</p>
+            <div class="book__links">
+              <a class="btn" href="https://www.amazon.com/dp/B0HT82JYN4" target="_blank" rel="noopener">Paperback <span class="price">$9.99</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="book">
+          <a class="book__cover" href="https://www.amazon.com/dp/B0HT9Z51DX" target="_blank" rel="noopener" aria-label="Tiny Rex's Big Day 페이퍼백, 아마존에서 보기">
+            <img src="assets/cover-dino.webp" alt="Tiny Rex's Big Day 어린이 그림책 표지" width="620" height="620" loading="lazy">
+          </a>
+          <div class="book__info">
+            <span class="chip chip--green">Kids Picture Book</span>
+            <h3>Tiny Rex&rsquo;s Big Day</h3>
+            <p class="series">A Little Dinosaur with a Big Heart</p>
+            <div class="book__links">
+              <a class="btn" href="https://www.amazon.com/dp/B0HT9Z51DX" target="_blank" rel="noopener">Paperback <span class="price">$9.99</span></a>
+              <a class="btn btn--soft" href="https://www.amazon.com/dp/B0H2RZZWMP" target="_blank" rel="noopener">Kindle <span class="price">$2.99</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stickers">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>💬 라인 스티커</h2>
+        <span class="en">LINE Stickers</span>
+      </div>
+      <p class="sec-sub">
+        호두냥과 카피바라, 16종씩 여섯 세트. 한국어·일본어 스토어에서 만나보세요.
+        <span class="en">Six sticker sets of 16 — Korean, English &amp; Japanese.</span>
+      </p>
+
+      <div class="stickers">
+        <a class="sticker" href="https://line.me/S/sticker/38378786" target="_blank" rel="noopener">
+          <img src="assets/hodu-winter-ko.webp" alt="호두냥의 겨울 인사 스티커" width="370" height="320" loading="lazy">
+          <h3>호두냥의 겨울 인사</h3>
+          <p>Hodu Cat&rsquo;s Winter Greetings</p>
+          <span class="badge">KR · EN</span>
+        </a>
+
+        <a class="sticker" href="https://line.me/S/sticker/38378758" target="_blank" rel="noopener">
+          <img src="assets/hodu-winter-jp.webp" alt="ホドゥにゃんの冬のごあいさつ スタンプ" width="370" height="320" loading="lazy">
+          <h3>ホドゥにゃんの冬のごあいさつ</h3>
+          <p>Hodu Cat&rsquo;s Winter Greetings</p>
+          <span class="badge badge--jp">JP</span>
+        </a>
+
+        <a class="sticker" href="https://line.me/S/sticker/38396193" target="_blank" rel="noopener">
+          <img src="assets/tangerine-ko.webp" alt="귤 도둑 카피바라와 고양이 스티커" width="370" height="320" loading="lazy">
+          <h3>귤 도둑 카피바라와 고양이</h3>
+          <p>Tangerine Thief Capybara &amp; Cat</p>
+          <span class="badge">KR · EN</span>
+        </a>
+
+        <a class="sticker" href="https://line.me/S/sticker/38396188" target="_blank" rel="noopener">
+          <img src="assets/tangerine-jp.webp" alt="ミカンどろうぼうカピバラとネコ スタンプ" width="370" height="320" loading="lazy">
+          <h3>ミカンどろうぼうカピバラとネコ</h3>
+          <p>Tangerine Thief Capybara &amp; Cat</p>
+          <span class="badge badge--jp">JP</span>
+        </a>
+
+        <a class="sticker" href="https://store.line.me/stickershop/product/38335233/ko" target="_blank" rel="noopener">
+          <img src="assets/hodu-hello-ko.webp" alt="안녕! 난 호두냥 스티커" width="370" height="320" loading="lazy">
+          <h3>안녕! 난 호두냥</h3>
+          <p>Hi! I&rsquo;m Hodu Cat</p>
+          <span class="badge">KR · EN</span>
+        </a>
+
+        <a class="sticker" href="https://line.me/S/sticker/38335228" target="_blank" rel="noopener">
+          <img src="assets/hodu-hello-jp.webp" alt="おはよう！ホドゥにゃん スタンプ" width="370" height="320" loading="lazy">
+          <h3>おはよう！ホドゥにゃん</h3>
+          <p>Hi! Hodu Cat</p>
+          <span class="badge badge--jp">JP</span>
+        </a>
+      </div>
+
+      <a class="author-link" href="https://line.me/S/shop/sticker/author/6864287" target="_blank" rel="noopener">
+        <span>
+          라인 스토어 작가 페이지
+          <span class="small">See all sticker sets by Hodu dapanda</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>▶ 공식 채널</h2>
+        <span class="en">Official Channels</span>
+      </div>
+      <p class="sec-sub">
+        음악과 ASMR, 짧은 영상까지 — 새 소식이 올라오는 곳.
+        <span class="en">Music, ASMR and short videos, fresh every week.</span>
+      </p>
+
+      <div class="channels">
+        <a class="channel" href="https://www.youtube.com/@hodudabang" target="_blank" rel="noopener">
+          <span class="ico ico--yt" aria-hidden="true">▶</span>
+          <div>
+            <h3>호두 voice</h3>
+            <p>YouTube · 음악 &amp; ASMR</p>
+          </div>
+          <span class="go" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="channel" href="https://clip.naver.com/@8a2nxh6mzo" target="_blank" rel="noopener">
+          <span class="ico ico--clip" aria-hidden="true">🎬</span>
+          <div>
+            <h3>호두다판다</h3>
+            <p>NAVER Clip · 숏클립</p>
+          </div>
+          <span class="go" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="channel" href="https://www.tiktok.com/@gms8249" target="_blank" rel="noopener">
+          <span class="ico ico--tt" aria-hidden="true">♪</span>
+          <div>
+            <h3>TikTok</h3>
+            <p>@gms8249 · 숏폼 영상</p>
+          </div>
+          <span class="go" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-line"></div>
+    <img class="mark" src="assets/hodu-mark.webp" alt="" width="46" height="46" loading="lazy">
+    <div class="name">Hodu dapanda · 호두다판다</div>
+    <p class="small">© 2026 Hodu dapanda. All rights reserved.<br>Books on Amazon · Stickers on LINE STORE</p>
+  </div>
+</footer>
+
+</body>
+</html>
