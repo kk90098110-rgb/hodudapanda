@@ -4,7 +4,7 @@
 A cozy little shop of books, stickers & sounds.
 
 - **Amazon Books** — Bold & Easy coloring books, kids picture book
-- **LINE Stickers** — 6 sets (KR/EN · JP)
+- **LINE Stickers** — 14 sets (KR/EN · JP)
 - **Channels** — YouTube · NAVER Clip · TikTok
 
 Static single page, served with GitHub Pages.
